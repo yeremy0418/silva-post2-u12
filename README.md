@@ -38,10 +38,10 @@ El workflow `arquitectura.yml` en GitHub Actions ejecuta las reglas ArchUnit en 
 
 *Ejecución local de las 5 reglas ArchUnit*
 
-![Pipeline verde](docs/pipelineVerde.png)
+![Pipeline verde](docs/pipeline-verde.png)
 
 *Pipeline exitoso tras revertir la violación*
 
-![Pipeline rojo](docs/pipelineRojo.png)
+![Pipeline rojo](docs/pipeline-rojo.png)
 
 *Pipeline fallido por violación intencional de arquitectura*
