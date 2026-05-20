@@ -1,5 +1,7 @@
 package com.empresa.pedidos.dominio;
 
+import com.empresa.pedidos.infraestructura.persistencia.RepositorioPedidosJpa;
+
 public class Pedido {
     private Long id;
     private TipoPedido tipo;
@@ -45,5 +47,9 @@ public class Pedido {
 
     public void setEstado(EstadoPedido estado) {
         this.estado = estado;
+    }
+
+    public void violacionArquitectura() {
+        new RepositorioPedidosJpa();
     }
 }
