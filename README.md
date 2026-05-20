@@ -24,10 +24,24 @@ mvn test -Dtest=ReglasArquitectura
 
 Las decisiones arquitectónicas están documentadas en `docs/adr/`:
 
-- **ADR-001**: Arquitectura Hexagonal para aislar el dominio
-- **ADR-002**: Factory + Strategy para selección de procesador
-- **ADR-003**: Spring Events (Observer) para notificaciones
+- [ADR-001: Arquitectura Hexagonal para aislar el dominio](docs/adr/ADR-001.md)
+- [ADR-002: Factory + Strategy para selección de procesador](docs/adr/ADR-002.md)
+- [ADR-003: Spring Events (Observer) para notificaciones](docs/adr/ADR-003.md)
 
 ## CI/CD
 
 El workflow `arquitectura.yml` en GitHub Actions ejecuta las reglas ArchUnit en cada push a `main`/`develop` y en PRs contra `main`.
+
+## Capturas
+
+![Tests de arquitectura](docs/test-reglas-arquitectura.png)
+
+*Ejecución local de las 5 reglas ArchUnit*
+
+![Pipeline verde](docs/pipelineVerde.png)
+
+*Pipeline exitoso tras revertir la violación*
+
+![Pipeline rojo](docs/pipelineRojo.png)
+
+*Pipeline fallido por violación intencional de arquitectura*
